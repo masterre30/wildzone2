@@ -1,0 +1,90 @@
+{
+  "seller_name": "ИП Волков А.С. (Мультимаркетплейс)",
+  "currency": "RUB",
+  "period": {
+    "start": "2026-11-10",
+    "end": "2026-12-09",
+    "days": 30
+  },
+  "default_thresholds": {
+    "sales_drop_pct": 35.0,
+    "max_return_rate_pct": 18.0,
+    "price_index_min": 0.9,
+    "price_index_max": 1.12,
+    "min_stock_days": 7
+  },
+  "products": [
+    {
+      "sku": "SKU-101",
+      "wb_id": "WB-8841201",
+      "ozon_id": "OZ-55011",
+      "title": "Термокружка вакуумная 450 мл",
+      "category": "Посуда и термосы",
+      "cost_price": 420.0,
+      "base_price": 1190.0
+    },
+    {
+      "sku": "SKU-102",
+      "wb_id": "WB-8841202",
+      "ozon_id": "OZ-55012",
+      "title": "Увлажнитель воздуха ультразвуковой",
+      "category": "Климат и дом",
+      "cost_price": 890.0,
+      "base_price": 2290.0
+    },
+    {
+      "sku": "SKU-103",
+      "wb_id": "WB-8841203",
+      "ozon_id": "OZ-55013",
+      "title": "Набор органайзеров для хранения (6 шт.)",
+      "category": "Порядок в доме",
+      "cost_price": 310.0,
+      "base_price": 890.0
+    },
+    {
+      "sku": "SKU-104",
+      "wb_id": "WB-8841204",
+      "ozon_id": "OZ-55014",
+      "title": "Фитнес-резинки тканевые (набор 3 шт.)",
+      "category": "Спорт и фитнес",
+      "cost_price": 240.0,
+      "base_price": 750.0
+    },
+    {
+      "sku": "SKU-105",
+      "wb_id": "WB-8841205",
+      "ozon_id": "OZ-55015",
+      "title": "Беспроводная зарядная станция 3-в-1",
+      "category": "Электроника",
+      "cost_price": 1150.0,
+      "base_price": 2790.0
+    },
+    {
+      "sku": "SKU-106",
+      "wb_id": "WB-8841206",
+      "ozon_id": "OZ-55016",
+      "title": "Плед микрофибра 200x220 см",
+      "category": "Текстиль",
+      "cost_price": 560.0,
+      "base_price": 1490.0
+    },
+    {
+      "sku": "SKU-107",
+      "wb_id": "WB-8841207",
+      "ozon_id": "OZ-55017",
+      "title": "Коврик для йоги TPE 6 мм",
+      "category": "Спорт и фитнес",
+      "cost_price": 480.0,
+      "base_price": 1290.0
+    },
+    {
+      "sku": "SKU-108",
+      "wb_id": "WB-8841208",
+      "ozon_id": "OZ-55018",
+      "title": "Ночник-проектор звёздного неба",
+      "category": "Электроника",
+      "cost_price": 620.0,
+      "base_price": 1650.0
+    }
+  ]
+}
